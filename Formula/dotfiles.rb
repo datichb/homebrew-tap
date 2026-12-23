@@ -2,8 +2,8 @@
 class Dotfiles < Formula
   desc "Ton Mac prêt pour le travail en une commande"
   homepage "https://dotfiles.datiche.fr/"
-  url "https://github.com/datichb/dotfiles-publication/archive/refs/tags/v2026.12.23.2.tar.gz"
-  sha256 "2dcbb6bd44cb7e280305e71dcbee2e8b1d774c30d5bb029becf0d6bc0188f554"
+  url "https://github.com/datichb/dotfiles-publication/archive/refs/tags/v2026.12.23.3.tar.gz"
+  sha256 "08a75affe511ed73c6c80dc8f9bf1772a66c1d634a996f7f321996e2ef93e9f4"
   license "MIT"
 
   depends_on "chezmoi"
